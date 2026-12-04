@@ -1,8 +1,8 @@
 # Buy on Mac App Store
 
-**BRAW Toolbox** is a one-time payment of **USD$79.99** on the **Mac App Store**.
+**BRAW Toolbox** is a one-time payment of **AUD$79.99** in Australia and **USD$79.99** elsewhere in the world.
 
-This includes both the Mac and Vision Pro app.
+This single payment gives you access to the **Mac** and **Vision Pro** app.
 
 !!!success
 [**Buy now** on the **Mac App Store**](https://apps.apple.com/app/braw-toolbox/id6444061549)
