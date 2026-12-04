@@ -3,7 +3,7 @@
 > BRAW Toolbox allows you to work with Blackmagic RAW files natively and seamlessly everywhere on your Mac!
 
 - [BRAW Toolbox](https://brawtoolbox.fcp.cafe/readme.md): BRAW Toolbox
-- [Buy on Mac App Store](https://brawtoolbox.fcp.cafe/buy.md): BRAW Toolbox is a one-time payment of USD$79.99 on the Mac App Store.
+- [Buy on Mac App Store](https://brawtoolbox.fcp.cafe/buy.md): BRAW Toolbox is a one-time payment of AUD$79.99 in Australia and USD$79.99 elsewhere in the world.
 - [Educational Pricing](https://brawtoolbox.fcp.cafe/educational.md): Educational institutions can get a 50% discount when they purchase 20 or more copies through Apple School Manager.
 - [System Requirements](https://brawtoolbox.fcp.cafe/system-requirements.md): BRAW Toolbox on Mac requires macOS Sequoia 15 (or later).
 - [Installation](https://brawtoolbox.fcp.cafe/installation.md): BRAW Toolbox contains a Media Extension allowing you to play back Blackmagic RAW in QuickTime Player, Final Cut Pro, Compressor and any other macOS applications that support Media Extensions.
