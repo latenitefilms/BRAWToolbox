@@ -1,5 +1,22 @@
 # Release Notes
 
+### 4.1.0 (111)
+
+**🎉 Released:**
+- Thursday 10th December 2026
+
+**🔨 Improvements:**
+- Updated the Vision Pro icon. Thanks Matthew Skiles - you're awesome!
+- Updated from Blackmagic RAW SDK v6.0 to v6.1. Thanks Blackmagic team!
+- Added support for Panasonic SHX1 Blackmagic RAW clips.
+- Added support for Sony FX6 Blackmagic RAW clips.
+- Renamed the Workflow Extension to "BRAW Toolbox (Legacy)" and added an explanation when first launching it.
+
+**🐞 Bug Fix:**
+- Fixed a potential crash. Thanks for reporting Garrett Batty!
+
+---
+
 ### 4.0.0 (109)
 
 **🎉 Released:**
