@@ -1,5 +1,19 @@
 # Release Notes
 
+### 4.2.0 (112)
+
+**🎉 Released:**
+- Saturday 12th December 2026
+
+**🔨 Improvements:**
+- This update is all about PERFORMANCE. Woohoo!
+- BRAW Toolbox v4.2.0 decodes 6K Blackmagic RAW footage faster and uses less memory when working at native resolution.
+- In tests on an Apple M4 Max Mac Studio, native 6K decode throughput was up to 1.35× that of BRAW Toolbox v4.1.0. Even on a 47-minute, 197 GB clip, throughput increased by 35%. Single-frame seeks took up to 28% less time on 6K footage and 5–6% less time on 16K dual-eye immersive footage. At the end of native decoding, the RAW Processor used 52–55% less memory on the 6K clips and 44% less on the 16K stereo clip.
+- Compared with Blackmagic RAW Player Media Extension v6.1 on the same 6K clips, decode throughput was 21–22% higher at native resolution (up to 1.22×) and 32–49% higher at half resolution (up to 1.49×). On the 47-minute clip, the first playback frame appeared about 10% sooner. Every pixel of the sampled native 6K frames matched both reference decoders bit for bit in 16-bit half-float output.
+- BRAW Toolbox Player opens clips more reliably, including after a relaunch. In Final Cut Pro, the reader makes fewer file-length queries when opening long clips.
+
+---
+
 ### 4.1.0 (111)
 
 **🎉 Released:**
