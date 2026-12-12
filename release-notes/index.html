@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850164296451">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850384619961">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../static/favicon.ico" />
-    <link href="../resources/css/retype.css?v=4.6.0.850164296451" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.850384619961" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.850164296451" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.850384619961" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.850164296451" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.850384619961" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -239,6 +239,20 @@
 
                 <!-- Page content  -->
 <h1 id="release-notes">Release Notes</h1>
+<h3 id="420-112">4.2.0 (112)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Saturday 12th December 2026</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F528;</span> Improvements:</strong></p>
+<ul>
+<li>This update is all about PERFORMANCE. Woohoo!</li>
+<li>BRAW Toolbox v4.2.0 decodes 6K Blackmagic RAW footage faster and uses less memory when working at native resolution.</li>
+<li>In tests on an Apple M4 Max Mac Studio, native 6K decode throughput was up to 1.35× that of BRAW Toolbox v4.1.0. Even on a 47-minute, 197 GB clip, throughput increased by 35%. Single-frame seeks took up to 28% less time on 6K footage and 5–6% less time on 16K dual-eye immersive footage. At the end of native decoding, the RAW Processor used 52–55% less memory on the 6K clips and 44% less on the 16K stereo clip.</li>
+<li>Compared with Blackmagic RAW Player Media Extension v6.1 on the same 6K clips, decode throughput was 21–22% higher at native resolution (up to 1.22×) and 32–49% higher at half resolution (up to 1.49×). On the 47-minute clip, the first playback frame appeared about 10% sooner. Every pixel of the sampled native 6K frames matched both reference decoders bit for bit in 16-bit half-float output.</li>
+<li>BRAW Toolbox Player opens clips more reliably, including after a relaunch. In Final Cut Pro, the reader makes fewer file-length queries when opening long clips.</li>
+</ul>
+<hr>
 <h3 id="410-111">4.1.0 (111)</h3>
 <p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
 <ul>
