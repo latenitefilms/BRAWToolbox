@@ -1,5 +1,30 @@
 # Release Notes
 
+### 4.3.0 (115)
+
+**🎉 Released:**
+- Saturday 26th December 2026
+
+**🥳 New Features:**
+- Added new **Immersive Shot Effects** for Final Cut Pro and Motion (with bundled Motion templates), including **World Pose**, stereo **Flip** and **Flop**, and a calibrated **Immersive Edge Blend Mask**. The Apple Vision Pro app can also design, preview, and share stereo edge blend masks.
+- Added **Lens Projection** for Final Cut Pro and Motion, allowing you to project connected layers (such as titles and graphics) through calibrated camera lens profiles, with Choose and Paste profile buttons directly in the Inspector.
+- Added the **Immersive Backdrop** generator for adding USDZ environments to your timeline, complete with a Choose USDZ… picker and preview thumbnails. **Immersive Export** embeds timed USDZ environments in both normal and foveated `.aivu` files, and the Apple Vision Pro app follows the Final Cut Pro playhead to project them live.
+- Added native immersive side-by-side **A/V Output** resolutions up to **16K (16320×7200)** (alongside 7680×3840 VR180 and 8640×4320 Apple Immersive), plus up to **8 custom named resolutions** with a Match Project helper.
+- Added **2D and 3D (Side-by-Side / Over-Under) streaming** from Final Cut Pro to Apple Vision Pro via a new **Content** setting, displaying rectilinear timelines in an aspect-matched Shared Space window.
+
+**🔨 Improvements:**
+- Major under-the-hood **Media Extension** pipeline improvements on Apple silicon for faster clip opening, improved read-ahead and multi-card handling, direct 24-bit and 32-bit PCM audio reading, smarter `.sidecar` checking, and improved decoder context reuse across cuts on 12K clips to reduce memory spikes. Special thanks to Anthony Joey L!
+- Improved the **Quick Look** extension with live compact and full-size RAW parameter inspectors, LUT mode options matched to each clip's embedded or sidecar LUT, cleaner separation between RAW edits and media prefetch, and removal of the "Open in BRAW Toolbox" button.
+- The **Format Reader** now exposes standard QuickTime metadata fields (`Keywords`, `Description`, `Director`, `Producer`, `Author`, `Comment`, `Software`, `Make`, `Model`, and `CreationDate`, plus `Immersive` and `Stereoscopic` keywords for stereoscopic clips).
+- Improved **A/V Output** frame buffer sizing so 16K and custom rasters stay within a sensible memory budget.
+
+**🐞 Bug Fixes:**
+- Fixed a bug where the Format Reader reported audio track data rates 8× higher than the actual value (bits per second instead of bytes per second).
+- Fixed an issue where live Custom grade edits in `.sidecar` files could get out of sync across exports while a project remained open.
+- Improved Quick Look frame timeout handling so slow clip loads fail cleanly instead of stalling previews.
+
+---
+
 ### 4.2.0 (112)
 
 **🎉 Released:**
