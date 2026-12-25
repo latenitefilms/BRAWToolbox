@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850384619961">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851557644864">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../static/favicon.ico" />
-    <link href="../resources/css/retype.css?v=4.6.0.850384619961" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851557644864" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.850384619961" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851557644864" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.850384619961" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851557644864" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -239,6 +239,33 @@
 
                 <!-- Page content  -->
 <h1 id="release-notes">Release Notes</h1>
+<h3 id="430-115">4.3.0 (115)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Saturday 26th December 2026</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F973;</span> New Features:</strong></p>
+<ul>
+<li>Added new <strong>Immersive Shot Effects</strong> for Final Cut Pro and Motion (with bundled Motion templates), including <strong>World Pose</strong>, stereo <strong>Flip</strong> and <strong>Flop</strong>, and a calibrated <strong>Immersive Edge Blend Mask</strong>. The Apple Vision Pro app can also design, preview, and share stereo edge blend masks.</li>
+<li>Added <strong>Lens Projection</strong> for Final Cut Pro and Motion, allowing you to project connected layers (such as titles and graphics) through calibrated camera lens profiles, with Choose and Paste profile buttons directly in the Inspector.</li>
+<li>Added the <strong>Immersive Backdrop</strong> generator for adding USDZ environments to your timeline, complete with a Choose USDZ… picker and preview thumbnails. <strong>Immersive Export</strong> embeds timed USDZ environments in both normal and foveated <code translate="no" v-pre>.aivu</code> files, and the Apple Vision Pro app follows the Final Cut Pro playhead to project them live.</li>
+<li>Added native immersive side-by-side <strong>A/V Output</strong> resolutions up to <strong>16K (16320×7200)</strong> (alongside 7680×3840 VR180 and 8640×4320 Apple Immersive), plus up to <strong>8 custom named resolutions</strong> with a Match Project helper.</li>
+<li>Added <strong>2D and 3D (Side-by-Side / Over-Under) streaming</strong> from Final Cut Pro to Apple Vision Pro via a new <strong>Content</strong> setting, displaying rectilinear timelines in an aspect-matched Shared Space window.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F528;</span> Improvements:</strong></p>
+<ul>
+<li>Major under-the-hood <strong>Media Extension</strong> pipeline improvements on Apple silicon for faster clip opening, improved read-ahead and multi-card handling, direct 24-bit and 32-bit PCM audio reading, smarter <code translate="no" v-pre>.sidecar</code> checking, and improved decoder context reuse across cuts on 12K clips to reduce memory spikes. Special thanks to Anthony Joey L!</li>
+<li>Improved the <strong>Quick Look</strong> extension with live compact and full-size RAW parameter inspectors, LUT mode options matched to each clip&#x27;s embedded or sidecar LUT, cleaner separation between RAW edits and media prefetch, and removal of the &quot;Open in BRAW Toolbox&quot; button.</li>
+<li>The <strong>Format Reader</strong> now exposes standard QuickTime metadata fields (<code translate="no" v-pre>Keywords</code>, <code translate="no" v-pre>Description</code>, <code translate="no" v-pre>Director</code>, <code translate="no" v-pre>Producer</code>, <code translate="no" v-pre>Author</code>, <code translate="no" v-pre>Comment</code>, <code translate="no" v-pre>Software</code>, <code translate="no" v-pre>Make</code>, <code translate="no" v-pre>Model</code>, and <code translate="no" v-pre>CreationDate</code>, plus <code translate="no" v-pre>Immersive</code> and <code translate="no" v-pre>Stereoscopic</code> keywords for stereoscopic clips).</li>
+<li>Improved <strong>A/V Output</strong> frame buffer sizing so 16K and custom rasters stay within a sensible memory budget.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F41E;</span> Bug Fixes:</strong></p>
+<ul>
+<li>Fixed a bug where the Format Reader reported audio track data rates 8× higher than the actual value (bits per second instead of bytes per second).</li>
+<li>Fixed an issue where live Custom grade edits in <code translate="no" v-pre>.sidecar</code> files could get out of sync across exports while a project remained open.</li>
+<li>Improved Quick Look frame timeout handling so slow clip loads fail cleanly instead of stalling previews.</li>
+</ul>
+<hr>
 <h3 id="420-112">4.2.0 (112)</h3>
 <p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
 <ul>
